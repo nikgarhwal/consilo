@@ -1,0 +1,6 @@
+* text=auto eol=lf
+consilo.html -diff linguist-generated
+data/*.js -diff linguist-generated
+data/fonts.css -diff linguist-generated
+lib/three-objects.js -diff linguist-generated
+*.png binary

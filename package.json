@@ -1,0 +1,19 @@
+{
+  "name": "consilo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pick a look, see it straight away, and copy a design prompt into any AI.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:3d": "esbuild source/three-objects.src.js --bundle --minify --format=iife --global-name=T3 --outfile=lib/three-objects.js",
+    "test": "node tests/app.cjs && node tests/effects.cjs && node tests/options.cjs web"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "^1.66.1",
+    "three": "0.188.0"
+  }
+}
